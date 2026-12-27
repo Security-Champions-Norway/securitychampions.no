@@ -20,12 +20,12 @@
     "@11ty/eleventy": "3.1.8",
     "@11ty/eleventy-plugin-rss": "3.1.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "5.0.2",
-    "ics": "3.12.1"
+    "ics": "3.13.3"
   },
   "devDependencies": {
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "prettier": "3.10.2"
+    "prettier": "3.10.3"
   },
   "lint-staged": {
     "*.{js,css,md,html}": "prettier --write"
